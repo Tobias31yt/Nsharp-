@@ -1,0 +1,3 @@
+console.ill
+
+#autoimport main.n [import console.println]

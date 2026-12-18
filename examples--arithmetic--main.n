@@ -1,0 +1,9 @@
+#link main.link
+
+class Main (
+    fn main[] -> i32 (
+        let a: i32 = 6
+        let b: i32 = 7
+        return a * b
+    )
+)

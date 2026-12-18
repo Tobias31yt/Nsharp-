@@ -1,0 +1,6 @@
+console.ill
+
+#autoimport main.n [import console.println]
+
+#compile.exclude:
+console.ill

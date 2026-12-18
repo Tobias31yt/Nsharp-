@@ -1,0 +1,11 @@
+#link kernel.link
+
+class Kernel (
+    fn main[] (
+        initializePlatform[]
+        initializeMemory[]
+        while true (
+            idle[]
+        )
+    )
+)

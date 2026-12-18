@@ -1,0 +1,6 @@
+platform.ill
+memory.ill
+
+#autoimport entry.n [import platform.initializePlatform]
+#autoimport entry.n [import memory.initializeMemory]
+#autoimport entry.n [import platform.idle]

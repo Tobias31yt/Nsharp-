@@ -1,0 +1,7 @@
+#link project.link
+
+class Main (
+    fn main[] -> i32 (
+        return Math.add[40, 2]
+    )
+)

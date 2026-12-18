@@ -1,0 +1,7 @@
+#link main.link
+
+class Main (
+    fn main[] (
+        println["Using an external console driver"]
+    )
+)
